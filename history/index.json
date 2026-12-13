@@ -1,45 +1,10 @@
 {
- "mid": "1E7cefbjfT33zErTQADATnyZ_SVChrJc",
  "snapshots": [
   {
-   "d": "2026-11-05",
-   "f": "2026-11-05.kml.gz",
-   "h": "ff71b0d6670a23ef84fc47008b0ca51275f0f1e5ff67882945a117e2fab92a38"
-  },
-  {
-   "d": "2026-11-08",
-   "f": "2026-11-08.kml.gz",
-   "h": "07fcad26a40c26c18c739a93647252acaf829de9b0b6e4d07e67d7e3cae91b75"
-  },
-  {
-   "d": "2026-11-09",
-   "f": "2026-11-09.kml.gz",
-   "h": "57e659033b204c7d61b7ec74dd165f3c620d26bffca5f7a03726996aba68192d"
-  },
-  {
-   "d": "2026-11-12",
-   "f": "2026-11-12.kml.gz",
-   "h": "f24d20edbd9b5519cc403501b9eae1c3df749a6b1b06f4fe5feaa626bf3a70f8"
-  },
-  {
-   "d": "2026-11-15",
-   "f": "2026-11-15.kml.gz",
-   "h": "15db1341f414b3f399a43786f8d9fce26e7d35a2adc914bed5b57c5fe83c3731"
-  },
-  {
-   "d": "2026-11-25",
-   "f": "2026-11-25.kml.gz",
-   "h": "d1414c9b1047c77e89272536b619b28580dbb6475a3e535898e073817fec68a7"
-  },
-  {
-   "d": "2026-12-10",
-   "f": "2026-12-10.kml.gz",
-   "h": "c4e9cb0d0ca3f5a2f8840b90375529abf5df812b5df41759502fee814717e5f5"
-  },
-  {
-   "d": "2026-12-11",
-   "f": "2026-12-11.kml.gz",
-   "h": "9bee8582acc19e8751d3f4fbd79b3f5ef1c30bbf4f97d606697d027404aa8dcd"
+   "d": "2026-12-13",
+   "f": "2026-12-13.kml.gz",
+   "h": "33f97dcc47fbf980d6fa0af4c4d85a863683c65a8de8e1951eca408464e79352"
   }
- ]
+ ],
+ "mid": "1t3Z2MIixTNEBBfzBShU0f0KJsPMCs0Y"
 }
